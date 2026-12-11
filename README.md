@@ -6,8 +6,6 @@
 
 Entry for make.fun bounty [u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7).
 
-Bounty page: https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7
-
 The program writes one brutally honest popup line (175 characters, max 199) to `/output/entry.txt`:
 
 > Restart required to install updates. Autosave saved everything except the paragraph that mattered, at 11:58 p.m., two minutes before your deadline. [Restart now] [Restart now]
@@ -21,4 +19,3 @@ python3 main.py
 ```
 
 Tested locally with python3 main.py.
-
