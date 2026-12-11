@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-# Entry line is 175 characters, max 199. Autosave betrays you.
+
 """Restart Required to Update: The Honest One-Line Popup
 
-Writes one brutally honest popup line to /output/entry.txt
-
+Writes one brutally honest popup line to /output/entry.txt:
+a restart interrupts work late at night, minutes before a deadline,
+and autosave has saved everything except the paragraph that mattered.
 """
 
 import os
 
 
-ENTRY = "Restart required to install updates. Autosave saved everything except the paragraph that mattered, at 11:58 p.m., two minutes before your deadline. [Restart now] [Restart now]"
+ENTRY = "Restart required to install updates. Autosave saved every word except the one paragraph that mattered, at 11:58 p.m., minutes before your deadline. [Restart now] [Restart now]"
 
 
 def main():
